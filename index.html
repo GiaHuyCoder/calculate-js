@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Enter Numbers and Calculate</h1>
+    <form id="my_form">
+        <div>
+            <label for="number_a">Number A: </label>
+            <input type="number" id="number_a" name="number_a">
+        </div>
+        <div>
+             <label for="numer_b">Number B: </label>
+            <input type="number" id="number_b" name="number_b">
+        </div>
+        <div>
+            <select id="operator">
+                <option value="addition">+</option>
+                <option value="subtraction">-</option>
+                <option value="multiplication">*</option>
+                <option value="division">/</option>
+            </select>
+        </div>
+        <div>
+            <button type="submit" class="button">Calculate</button>
+        </div>
+        <div>
+            <label for="result">Result: </label>
+            <input type="number" id="result" name="result">
+        </div>
+        
+    </form>
+    <script src="/app.js"></script>
+</body>
+</html>
